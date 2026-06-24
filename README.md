@@ -2,7 +2,6 @@
 
 # Muhammad Abdul Muneeb
 
-### Business Analytics Intern @ OGDCL
 ### Data Analytics Intern @ Decode Lab
 
 ### Business Analytics • Business Intelligence • Data Analytics
